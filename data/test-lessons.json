@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "language": "en",
+    "title": "The Water Cycle",
+    "text": "The sun warms water in rivers and oceans. Warm water turns into water vapour through evaporation. In the cool sky, condensation forms clouds. Rain falls back to Earth as precipitation."
+  },
+  {
+    "id": 2,
+    "language": "en",
+    "title": "Parts of a Plant",
+    "text": "A plant has roots in the soil to drink water. The stem carries water to each leaf. Leaves use sunlight and carbon dioxide for photosynthesis. Flowers make each seed."
+  },
+  {
+    "id": 3,
+    "language": "en",
+    "title": "Simple Machines",
+    "text": "A simple machine reduces the force we need. A lever tips on a point. A pulley uses a wheel and rope. A ramp helps lift heavy boxes."
+  },
+  {
+    "id": 4,
+    "language": "en",
+    "title": "Our Community",
+    "text": "A community shares a neighbourhood. A farmer grows food. A teacher guides students. A doctor and nurse help people stay well."
+  },
+  {
+    "id": 5,
+    "language": "en",
+    "title": "The Five Senses",
+    "text": "Our five senses are sight, hearing, smell, taste, and touch. Light helps us see. Sound travels to our ears."
+  },
+  {
+    "id": 6,
+    "language": "en",
+    "title": "Healthy Food",
+    "text": "A balanced diet gives us energy. Fruits have vitamins. Lentils give protein. Clean water keeps us healthy."
+  },
+  {
+    "id": 7,
+    "language": "en",
+    "title": "States of Matter",
+    "text": "Matter can be solid, liquid, or gas. Heat changes ice to liquid water. Temperature measures how hot or cold something is."
+  },
+  {
+    "id": 8,
+    "language": "en",
+    "title": "Fractions and Area",
+    "text": "A fraction shows equal parts of a whole. A percentage is out of 100. Area measures the space inside a shape, and perimeter measures the outside."
+  },
+  {
+    "id": 9,
+    "language": "ne",
+    "title": "जल चक्र (Water Cycle)",
+    "text": "सूर्यको तापले नदी र महासागरको पानी तातो हुन्छ। तातो पानी वाष्पीकरण (evaporation) भएर आकाशमा जान्छ। चिसो हावामा सङ्घनन (condensation) भएर बादल बन्छ र वर्षा (rain) पर्छ।"
+  },
+  {
+    "id": 10,
+    "language": "ne",
+    "title": "बिरुवाका भागहरू (Parts of a Plant)",
+    "text": "बिरुवाको जरा माटोमुनि हुन्छ र पानी सोस्छ। डाँठले पातसम्म पानी पुर्‍याउँछ। पातले सूर्यको किरण र हावाबाट प्रकाश संश्लेषण (photosynthesis) गरी खाना बनाउँछ।"
+  }
+]
